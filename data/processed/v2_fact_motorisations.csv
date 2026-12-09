@@ -1,0 +1,39 @@
+﻿annee,periode,base,motorisation,famille,ordre,ventes,part_pct,source
+2016,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,162929,99.89,Déduit : marché total − électrifiés
+2016,Année complète,VP + VUL,Électrifié (non détaillé),Électrifié,5,181,0.11,AIVAM via moteur.ma
+2017,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,168251,99.8,Déduit : marché total − électrifiés
+2017,Année complète,VP + VUL,Électrifié (non détaillé),Électrifié,5,342,0.2,AIVAM via moteur.ma
+2018,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,176219,99.36,Déduit : marché total − électrifiés
+2018,Année complète,VP + VUL,Électrifié (non détaillé),Électrifié,5,1140,0.64,AIVAM via moteur.ma
+2019,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,164247,98.99,Déduit : marché total − électrifiés
+2019,Année complète,VP + VUL,Hybride (HEV),Électrifié,2,1546,0.93,AIVAM via moteur.ma
+2019,Année complète,VP + VUL,Hybride rechargeable (PHEV),Électrifié,3,113,0.07,AIVAM via moteur.ma
+2019,Année complète,VP + VUL,Électrique (BEV),Électrifié,4,12,0.01,AIVAM via moteur.ma
+2020,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,131551,98.68,Déduit : marché total − électrifiés
+2020,Année complète,VP + VUL,Hybride (HEV),Électrifié,2,1593,1.19,AIVAM via moteur.ma
+2020,Année complète,VP + VUL,Hybride rechargeable (PHEV),Électrifié,3,148,0.11,AIVAM via moteur.ma
+2020,Année complète,VP + VUL,Électrique (BEV),Électrifié,4,16,0.01,AIVAM via moteur.ma
+2021,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,170059,96.98,Déduit : marché total − électrifiés
+2021,Année complète,VP + VUL,Hybride (HEV),Électrifié,2,4654,2.65,AIVAM via moteur.ma
+2021,Année complète,VP + VUL,Hybride rechargeable (PHEV),Électrifié,3,380,0.22,AIVAM via moteur.ma
+2021,Année complète,VP + VUL,Électrique (BEV),Électrifié,4,267,0.15,AIVAM via moteur.ma
+2022,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,154023,95.42,Déduit : marché total − électrifiés
+2022,Année complète,VP + VUL,Hybride (HEV),Électrifié,2,6664,4.13,AIVAM via moteur.ma
+2022,Année complète,VP + VUL,Hybride rechargeable (PHEV),Électrifié,3,525,0.33,AIVAM via moteur.ma
+2022,Année complète,VP + VUL,Électrique (BEV),Électrifié,4,198,0.12,AIVAM via moteur.ma
+2023,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,154243,95.51,AIVAM via moteur.ma
+2023,Année complète,VP + VUL,Hybride (HEV),Électrifié,2,6227,3.86,AIVAM via moteur.ma
+2023,Année complète,VP + VUL,Hybride rechargeable (PHEV),Électrifié,3,561,0.35,AIVAM via moteur.ma
+2023,Année complète,VP + VUL,Électrique (BEV),Électrifié,4,463,0.29,AIVAM via moteur.ma
+2024,Année complète,VP + VUL,Thermique (diesel + essence),Thermique,1,165267,93.69,AIVAM via moteur.ma
+2024,Année complète,VP + VUL,Hybride (HEV),Électrifié,2,8190,4.64,AIVAM via moteur.ma
+2024,Année complète,VP + VUL,Hybride rechargeable (PHEV),Électrifié,3,1819,1.03,AIVAM via moteur.ma
+2024,Année complète,VP + VUL,Électrique (BEV),Électrifié,4,1125,0.64,AIVAM via moteur.ma
+2025,Janv–Nov,VP + VUL,Thermique (diesel + essence),Thermique,1,190136,91.4,AIVAM via moteur.ma
+2025,Janv–Nov,VP + VUL,Hybride (HEV),Électrifié,2,10764,5.17,AIVAM via moteur.ma
+2025,Janv–Nov,VP + VUL,Hybride rechargeable (PHEV),Électrifié,3,5976,2.87,AIVAM via moteur.ma
+2025,Janv–Nov,VP + VUL,Électrique (BEV),Électrifié,4,1142,0.55,AIVAM via moteur.ma
+2026,Janv–Nov,VP,Thermique (diesel + essence),Thermique,1,168195,84.17,Déduit : VP Janv–Nov (199 825) − électrifiés
+2026,Janv–Nov,VP,Hybride (HEV),Électrifié,2,15094,7.55,"AIVAM via Le Matin, 03/12/2026"
+2026,Janv–Nov,VP,Hybride rechargeable (PHEV),Électrifié,3,14620,7.32,Déduit : électrifiés hors hybrides légers (31 630) − HEV − BEV
+2026,Janv–Nov,VP,Électrique (BEV),Électrifié,4,1916,0.96,"AIVAM via Le Matin, 03/12/2026"

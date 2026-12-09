@@ -1,0 +1,29 @@
+﻿marque,slug_wandaloo,pays_origine,zone,groupe,nb_modeles,prix_bas_dh,prix_haut_dh,part_modeles_electrifies
+Dacia,dacia,Roumanie,Europe,Renault Group,9.0,158000.0,215000.0,33.3
+Renault,renault,France,Europe,Renault Group,16.0,239375.0,284500.0,50.0
+Peugeot,peugeot,France,Europe,Stellantis,9.0,222700.0,275600.0,11.1
+Citroen,citroen,France,Europe,Stellantis,7.0,169500.0,196000.0,14.3
+Opel,opel,Allemagne,Europe,Stellantis,7.0,204500.0,235000.0,28.6
+Fiat,fiat,Italie,Europe,Stellantis,6.0,200000.0,236075.0,16.7
+Jeep,jeep,États-Unis,Amérique,Stellantis,3.0,282700.0,315000.0,33.3
+Volkswagen,volkswagen,Allemagne,Europe,Volkswagen Group,8.0,291000.0,319000.0,0.0
+Skoda,skoda,Tchéquie,Europe,Volkswagen Group,7.0,214400.0,297900.0,0.0
+Seat,seat,Espagne,Europe,Volkswagen Group,4.0,204650.0,251400.0,0.0
+Cupra,cupra,Espagne,Europe,Volkswagen Group,4.0,360900.0,371400.0,25.0
+Audi,audi,Allemagne,Europe,Volkswagen Group,15.0,422450.0,583000.0,13.3
+BMW,bmw,Allemagne,Europe,BMW Group,22.0,579000.0,691000.0,27.3
+Mercedes-Benz,mercedes,Allemagne,Europe,Mercedes-Benz Group,27.0,594000.0,789000.0,37.0
+Land Rover,land-rover,Royaume-Uni,Europe,JLR,8.0,1003080.0,1174680.0,25.0
+Volvo,volvo,Suède,Europe,Geely,5.0,399000.0,480000.0,60.0
+Ford,ford,États-Unis,Amérique,Ford,3.0,339500.0,380000.0,66.7
+Hyundai,hyundai,Corée du Sud,Asie (Corée/Japon),Hyundai Motor Group,14.0,207400.0,329900.0,57.1
+Kia,kia,Corée du Sud,Asie (Corée/Japon),Hyundai Motor Group,13.0,313900.0,369000.0,46.2
+Toyota,toyota,Japon,Asie (Corée/Japon),Toyota,10.0,276650.0,311900.0,80.0
+Nissan,nissan,Japon,Asie (Corée/Japon),Renault-Nissan-Mitsubishi,4.0,215400.0,277400.0,50.0
+Mitsubishi,mitsubishi,Japon,Asie (Corée/Japon),Renault-Nissan-Mitsubishi,1.0,219000.0,219000.0,0.0
+BYD,byd,Chine,Chine,BYD,11.0,279900.0,355900.0,100.0
+DFSK,dfsk,Chine,Chine,Dongfeng,2.0,211000.0,227000.0,50.0
+Dongfeng,dongfeng,Chine,Chine,Dongfeng,5.0,239000.0,269000.0,80.0
+Changan,changan,Chine,Chine,Changan,6.0,159900.0,219900.0,16.7
+MG,mg,Chine,Chine,SAIC,7.0,182000.0,239000.0,57.1
+Autres marques,,Divers,Autres (dont marques chinoises),,90.0,229225.0,335950.0,

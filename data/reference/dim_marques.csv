@@ -1,0 +1,29 @@
+﻿marque,slug_wandaloo,pays_origine,zone,groupe
+Dacia,dacia,Roumanie,Europe,Renault Group
+Renault,renault,France,Europe,Renault Group
+Peugeot,peugeot,France,Europe,Stellantis
+Citroen,citroen,France,Europe,Stellantis
+Opel,opel,Allemagne,Europe,Stellantis
+Fiat,fiat,Italie,Europe,Stellantis
+Jeep,jeep,États-Unis,Amérique,Stellantis
+Volkswagen,volkswagen,Allemagne,Europe,Volkswagen Group
+Skoda,skoda,Tchéquie,Europe,Volkswagen Group
+Seat,seat,Espagne,Europe,Volkswagen Group
+Cupra,cupra,Espagne,Europe,Volkswagen Group
+Audi,audi,Allemagne,Europe,Volkswagen Group
+BMW,bmw,Allemagne,Europe,BMW Group
+Mercedes-Benz,mercedes,Allemagne,Europe,Mercedes-Benz Group
+Land Rover,land-rover,Royaume-Uni,Europe,JLR
+Volvo,volvo,Suède,Europe,Geely
+Ford,ford,États-Unis,Amérique,Ford
+Hyundai,hyundai,Corée du Sud,Asie (Corée/Japon),Hyundai Motor Group
+Kia,kia,Corée du Sud,Asie (Corée/Japon),Hyundai Motor Group
+Toyota,toyota,Japon,Asie (Corée/Japon),Toyota
+Nissan,nissan,Japon,Asie (Corée/Japon),Renault-Nissan-Mitsubishi
+Mitsubishi,mitsubishi,Japon,Asie (Corée/Japon),Renault-Nissan-Mitsubishi
+BYD,byd,Chine,Chine,BYD
+DFSK,dfsk,Chine,Chine,Dongfeng
+Dongfeng,dongfeng,Chine,Chine,Dongfeng
+Changan,changan,Chine,Chine,Changan
+MG,mg,Chine,Chine,SAIC
+Autres marques,,Divers,Autres (dont marques chinoises),

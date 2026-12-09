@@ -1,0 +1,375 @@
+﻿marque_slug,modele,url_modele,prix_min_dh,prix_max_dh,prix_milieu_dh,energies,nb_energies,energie_unique,est_electrifie,puissance_fiscale,puissance_ch,nb_versions,date_extraction,gamme_prix
+abarth,ABARTH 595,https://www.wandaloo.com/neuf/abarth/595/,324500.0,349000.0,336750.0,Essence,1,Essence,Non,8 cv,165 ch,2,2026-12-08,300–500 k DH
+abarth,ABARTH 695,https://www.wandaloo.com/neuf/abarth/695/,352000.0,377000.0,364500.0,Essence,1,Essence,Non,8 cv,185 ch,2,2026-12-08,300–500 k DH
+alfa-romeo,ALFA ROMEO Junior,https://www.wandaloo.com/neuf/alfa-romeo/junior/,299000.0,327545.0,313272.0,Essence,1,Essence,Non,6 cv,145 ch,2,2026-12-08,200–300 k DH
+alfa-romeo,ALFA ROMEO Junior EV,https://www.wandaloo.com/neuf/alfa-romeo/junior-ev/,421000.0,421000.0,421000.0,Électrique,1,Électrique,Oui,4 cv,156 ch,1,2026-12-08,300–500 k DH
+alfa-romeo,ALFA ROMEO Tonale,https://www.wandaloo.com/neuf/alfa-romeo/tonale/,370000.0,460000.0,415000.0,Diesel,1,Diesel,Non,8 cv,130 ch,4,2026-12-08,300–500 k DH
+alfa-romeo,ALFA ROMEO Stelvio,https://www.wandaloo.com/neuf/alfa-romeo/stelvio/,510000.0,510000.0,510000.0,Diesel,1,Diesel,Non,8 cv,160 ch,1,2026-12-08,500 k–1 M DH
+audi,AUDI A1 Sportback,https://www.wandaloo.com/neuf/audi/a1-sportback/,310000.0,379000.0,344500.0,Essence,1,Essence,Non,6 cv,116 ch,2,2026-12-08,300–500 k DH
+audi,AUDI A3 Sportback,https://www.wandaloo.com/neuf/audi/a3-sportback/,351000.0,528000.0,439500.0,Diesel,1,Diesel,Non,8 cv,150 ch,4,2026-12-08,300–500 k DH
+audi,AUDI A3 Berline,https://www.wandaloo.com/neuf/audi/a3-berline/,391900.0,581000.0,486450.0,Diesel,1,Diesel,Non,8 cv,150 ch,5,2026-12-08,300–500 k DH
+audi,AUDI A5,https://www.wandaloo.com/neuf/audi/a5/,516000.0,704000.0,610000.0,Diesel,1,Diesel,Non,8 cv,204 ch,4,2026-12-08,500 k–1 M DH
+audi,AUDI A6,https://www.wandaloo.com/neuf/audi/a6/,583000.0,792000.0,687500.0,Diesel,1,Diesel,Non,8 cv,204 ch,3,2026-12-08,500 k–1 M DH
+audi,AUDI A6 e-tron,https://www.wandaloo.com/neuf/audi/a6-e-tron/,707000.0,822000.0,764500.0,Électrique,1,Électrique,Oui,17 cv,368 ch,2,2026-12-08,500 k–1 M DH
+audi,AUDI A8,https://www.wandaloo.com/neuf/audi/a8/,1459000.0,1459000.0,1459000.0,Diesel,1,Diesel,Non,12 cv,286 ch,1,2026-12-08,> 1 M DH
+audi,AUDI Q2,https://www.wandaloo.com/neuf/audi/q2/,328000.0,328000.0,328000.0,Diesel,1,Diesel,Non,8 cv,150 ch,1,2026-12-08,300–500 k DH
+audi,AUDI Q3,https://www.wandaloo.com/neuf/audi/q3/,453000.0,674000.0,563500.0,Diesel,1,Diesel,Non,8 cv,150 ch,4,2026-12-08,300–500 k DH
+audi,AUDI Q3 Sportback,https://www.wandaloo.com/neuf/audi/q3-sportback/,528000.0,706000.0,617000.0,Diesel,1,Diesel,Non,8 cv,150 ch,4,2026-12-08,500 k–1 M DH
+audi,AUDI Q5,https://www.wandaloo.com/neuf/audi/q5/,587000.0,821000.0,704000.0,Diesel,1,Diesel,Non,8 cv,204 ch,3,2026-12-08,500 k–1 M DH
+audi,AUDI Q5 Sportback,https://www.wandaloo.com/neuf/audi/q5-sportback/,625000.0,886000.0,755500.0,Diesel,1,Diesel,Non,8 cv,204 ch,4,2026-12-08,500 k–1 M DH
+audi,AUDI Q6 e-tron,https://www.wandaloo.com/neuf/audi/q6-e-tron/,898000.0,898000.0,898000.0,Électrique,1,Électrique,Oui,17 cv,388 ch,1,2026-12-08,500 k–1 M DH
+audi,AUDI Q7,https://www.wandaloo.com/neuf/audi/q7/,683000.0,985000.0,834000.0,Diesel,1,Diesel,Non,12 cv,286 ch,2,2026-12-08,500 k–1 M DH
+audi,AUDI Q8,https://www.wandaloo.com/neuf/audi/q8/,877000.0,1247000.0,1062000.0,Diesel,1,Diesel,Non,12 cv,286 ch,3,2026-12-08,500 k–1 M DH
+avatr,AVATR 07,https://www.wandaloo.com/neuf/avatr/07/,499900.0,499900.0,499900.0,Reev,1,REEV (électrique à prolongateur),Oui,9 cv,314 ch,1,2026-12-08,300–500 k DH
+avatr,AVATR 11,https://www.wandaloo.com/neuf/avatr/11/,699000.0,789000.0,744000.0,Électrique,1,Électrique,Oui,17 cv,578 ch,2,2026-12-08,500 k–1 M DH
+avatr,AVATR 12,https://www.wandaloo.com/neuf/avatr/12/,749900.0,749900.0,749900.0,Électrique,1,Électrique,Oui,11 cv,313 ch,1,2026-12-08,500 k–1 M DH
+baic,BAIC U5 Plus,https://www.wandaloo.com/neuf/baic/u5-plus/,165000.0,185000.0,175000.0,Essence,1,Essence,Non,9 cv,112 ch,3,2026-12-08,< 200 k DH
+baic,BAIC X35,https://www.wandaloo.com/neuf/baic/x35/,169000.0,195000.0,182000.0,Essence,1,Essence,Non,9 cv,147 ch,3,2026-12-08,< 200 k DH
+baic,BAIC X55,https://www.wandaloo.com/neuf/baic/x55/,229000.0,270000.0,249500.0,Essence,1,Essence,Non,9 cv,185 ch,3,2026-12-08,200–300 k DH
+baic,BAIC X7,https://www.wandaloo.com/neuf/baic/x7/,269000.0,300000.0,284500.0,Essence,1,Essence,Non,9 cv,185 ch,3,2026-12-08,200–300 k DH
+baic,BAIC BJ30e,https://www.wandaloo.com/neuf/baic/bj30e/,299000.0,330000.0,314500.0,Hybride,1,Hybride,Oui,10 cv,330 à 404 ch,2,2026-12-08,200–300 k DH
+bmw,BMW Série 1,https://www.wandaloo.com/neuf/bmw/serie-1/,346000.0,484000.0,415000.0,Diesel | Essence,2,Mixte,Non,8 cv,150 à 156 ch,5,2026-12-08,300–500 k DH
+bmw,BMW Série 2 Gran Coupé,https://www.wandaloo.com/neuf/bmw/serie-2-gran-coupe/,413000.0,531000.0,472000.0,Diesel | Essence,2,Mixte,Non,8 à 9 cv,150 à 156 ch,4,2026-12-08,300–500 k DH
+bmw,BMW Série 3,https://www.wandaloo.com/neuf/bmw/serie-3/,479900.0,852000.0,665950.0,Diesel | Essence,2,Mixte,Non,8 à 17 cv,190 à 386 ch,3,2026-12-08,300–500 k DH
+bmw,BMW Série 4 Cabriolet,https://www.wandaloo.com/neuf/bmw/serie-4-cabriolet/,731000.0,824000.0,777500.0,Diesel,1,Diesel,Non,8 cv,190 ch,2,2026-12-08,500 k–1 M DH
+bmw,BMW Série 4 Coupé,https://www.wandaloo.com/neuf/bmw/serie-4-coupe/,602000.0,1021000.0,811500.0,Essence,1,Essence,Non,11 à 17 cv,184 à 374 ch,4,2026-12-08,500 k–1 M DH
+bmw,BMW Série 4 Gran Coupé,https://www.wandaloo.com/neuf/bmw/serie-4-gran-coupe/,589000.0,654000.0,621500.0,Diesel,1,Diesel,Non,8 cv,190 ch,2,2026-12-08,500 k–1 M DH
+bmw,BMW Série 5,https://www.wandaloo.com/neuf/bmw/serie-5/,584000.0,775000.0,679500.0,Diesel | Essence,2,Mixte,Non,8 à 11 cv,197 à 208 ch,6,2026-12-08,500 k–1 M DH
+bmw,BMW Série 5 PHEV,https://www.wandaloo.com/neuf/bmw/serie-5-phev/,691000.0,1099000.0,895000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 à 17 cv,299 à 313 ch,6,2026-12-08,500 k–1 M DH
+bmw,BMW i5,https://www.wandaloo.com/neuf/bmw/i5/,986000.0,1142000.0,1064000.0,Électrique,1,Électrique,Oui,17 cv,340 ch,3,2026-12-08,500 k–1 M DH
+bmw,BMW Série 7,https://www.wandaloo.com/neuf/bmw/serie-7/,1447000.0,2107000.0,1777000.0,Diesel | Essence,2,Mixte,Non,17 à 25 cv,299 à 544 ch,6,2026-12-08,> 1 M DH
+bmw,BMW Série 7 PHEV,https://www.wandaloo.com/neuf/bmw/serie-7-phev/,1602000.0,1982000.0,1792000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,17 à 25 cv,489 à 571 ch,5,2026-12-08,> 1 M DH
+bmw,BMW X1,https://www.wandaloo.com/neuf/bmw/x1/,445900.0,557000.0,501450.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,300–500 k DH
+bmw,BMW X2,https://www.wandaloo.com/neuf/bmw/x2/,459900.0,567000.0,513450.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,300–500 k DH
+bmw,BMW X3,https://www.wandaloo.com/neuf/bmw/x3/,579000.0,715000.0,647000.0,Diesel,1,Diesel,Non,8 cv,197 ch,3,2026-12-08,500 k–1 M DH
+bmw,BMW X4,https://www.wandaloo.com/neuf/bmw/x4/,658000.0,733000.0,695500.0,Diesel,1,Diesel,Non,8 cv,190 ch,2,2026-12-08,500 k–1 M DH
+bmw,BMW X5,https://www.wandaloo.com/neuf/bmw/x5/,849000.0,924000.0,886500.0,Diesel,1,Diesel,Non,12 cv,298 ch,2,2026-12-08,500 k–1 M DH
+bmw,BMW X5 PHEV,https://www.wandaloo.com/neuf/bmw/x5-phev/,969000.0,1035000.0,1002000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,17 cv,489 ch,2,2026-12-08,500 k–1 M DH
+bmw,BMW X6,https://www.wandaloo.com/neuf/bmw/x6/,1010000.0,1079000.0,1044500.0,Diesel,1,Diesel,Non,12 cv,298 ch,2,2026-12-08,> 1 M DH
+bmw,BMW X7,https://www.wandaloo.com/neuf/bmw/x7/,1398000.0,1521000.0,1459500.0,Diesel | Essence,2,Mixte,Non,12 à 17 cv,352 à 381 ch,4,2026-12-08,> 1 M DH
+bmw,BMW iX,https://www.wandaloo.com/neuf/bmw/ix/,1201000.0,1201000.0,1201000.0,Électrique,1,Électrique,Oui,13 cv,408 ch,1,2026-12-08,> 1 M DH
+bmw,BMW XM,https://www.wandaloo.com/neuf/bmw/xm/,1691000.0,1691000.0,1691000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,25 cv,476 ch,1,2026-12-08,> 1 M DH
+bmw,BMW Z4,https://www.wandaloo.com/neuf/bmw/z4/,,,,Essence,1,Essence,Non,11 cv,197 ch,2,2026-12-08,
+byd,BYD Seagull,https://www.wandaloo.com/neuf/byd/seagull/,199900.0,199900.0,199900.0,Électrique,1,Électrique,Oui,4 cv,75 ch,1,2026-12-08,< 200 k DH
+byd,BYD SEAL 5 PHEV,https://www.wandaloo.com/neuf/byd/seal-5-phev/,259900.0,279900.0,269900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,212 ch,2,2026-12-08,200–300 k DH
+byd,BYD SEAL,https://www.wandaloo.com/neuf/byd/seal/,469900.0,529900.0,499900.0,Électrique,1,Électrique,Oui,11 à 17 cv,313 à 530 ch,2,2026-12-08,300–500 k DH
+byd,BYD HAN,https://www.wandaloo.com/neuf/byd/han/,659900.0,659900.0,659900.0,Électrique,1,Électrique,Oui,10 cv,516 ch,1,2026-12-08,500 k–1 M DH
+byd,BYD ATTO 2 PHEV,https://www.wandaloo.com/neuf/byd/atto-2-phev/,259900.0,289900.0,274900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 à 11 cv,166 à 212 ch,2,2026-12-08,200–300 k DH
+byd,BYD ATTO 3,https://www.wandaloo.com/neuf/byd/atto-3/,339900.0,369900.0,354900.0,Électrique,1,Électrique,Oui,10 cv,204 ch,2,2026-12-08,300–500 k DH
+byd,BYD ATTO 3 EVO,https://www.wandaloo.com/neuf/byd/atto-3-evo/,355900.0,389900.0,372900.0,Électrique,1,Électrique,Oui,9 à 17 cv,313 à 449 ch,2,2026-12-08,300–500 k DH
+byd,BYD SEALION 5 PHEV,https://www.wandaloo.com/neuf/byd/sealion-5-phev/,299900.0,324900.0,312400.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,212 ch,2,2026-12-08,200–300 k DH
+byd,BYD SEALION 7,https://www.wandaloo.com/neuf/byd/sealion-7/,489900.0,549900.0,519900.0,Électrique,1,Électrique,Oui,11 cv,313 à 530 ch,2,2026-12-08,300–500 k DH
+byd,BYD SEAL U PHEV,https://www.wandaloo.com/neuf/byd/seal-u-phev/,359900.0,409900.0,384900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 à 11 cv,217 à 323 ch,2,2026-12-08,300–500 k DH
+byd,BYD Ti 7 PHEV,https://www.wandaloo.com/neuf/byd/ti-7-phev/,459900.0,509900.0,484900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,483 ch,2,2026-12-08,300–500 k DH
+changan,CHANGAN Alsvin,https://www.wandaloo.com/neuf/changan/alsvin/,144900.0,154900.0,149900.0,Essence,1,Essence,Non,8 cv,98 ch,2,2026-12-08,< 200 k DH
+changan,CHANGAN CS15,https://www.wandaloo.com/neuf/changan/cs15/,144900.0,169900.0,157400.0,Essence,1,Essence,Non,7 cv,100 ch,3,2026-12-08,< 200 k DH
+changan,CHANGAN CS35+,https://www.wandaloo.com/neuf/changan/cs35/,204900.0,224900.0,214900.0,Essence,1,Essence,Non,8 cv,158 ch,3,2026-12-08,200–300 k DH
+changan,CHANGAN CS55+,https://www.wandaloo.com/neuf/changan/cs55/,234900.0,284900.0,259900.0,Essence,1,Essence,Non,9 cv,181 ch,3,2026-12-08,200–300 k DH
+changan,CHANGAN CS55 PHEV,https://www.wandaloo.com/neuf/changan/cs55-phev/,269900.0,269900.0,269900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,325 ch,1,2026-12-08,200–300 k DH
+changan,CHANGAN UNI-K,https://www.wandaloo.com/neuf/changan/uni-k/,434900.0,434900.0,434900.0,Essence,1,Essence,Non,11 cv,226 ch,1,2026-12-08,300–500 k DH
+chery,CHERY Arrizo 6,https://www.wandaloo.com/neuf/chery/arrizo-6/,149000.0,149000.0,149000.0,Essence,1,Essence,Non,9 cv,113 ch,1,2026-12-08,< 200 k DH
+chery,CHERY Tiggo 2 Pro,https://www.wandaloo.com/neuf/chery/tiggo-2-pro/,129000.0,129000.0,129000.0,Essence,1,Essence,Non,9 cv,107 ch,1,2026-12-08,< 200 k DH
+chery,CHERY Tiggo 3 X,https://www.wandaloo.com/neuf/chery/tiggo-3-x/,159000.0,159000.0,159000.0,Essence,1,Essence,Non,9 cv,102 ch,1,2026-12-08,< 200 k DH
+chery,CHERY Tiggo 4 Pro,https://www.wandaloo.com/neuf/chery/tiggo-4-pro/,155000.0,195000.0,175000.0,Essence,1,Essence,Non,9 cv,147 ch,3,2026-12-08,< 200 k DH
+chery,CHERY Tiggo 4 Cross HEV,https://www.wandaloo.com/neuf/chery/tiggo-4-cross-hev/,209000.0,239000.0,224000.0,Hybride,1,Hybride,Oui,11 cv,211 ch,2,2026-12-08,200–300 k DH
+chery,CHERY Tiggo 7 Pro PHEV,https://www.wandaloo.com/neuf/chery/tiggo-7-pro-phev/,269000.0,299000.0,284000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,346 ch,2,2026-12-08,200–300 k DH
+chery,CHERY Tiggo 8 Pro PHEV,https://www.wandaloo.com/neuf/chery/tiggo-8-pro-phev/,329000.0,329000.0,329000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,346 ch,1,2026-12-08,300–500 k DH
+chery,CHERY Tiggo 9 PHEV,https://www.wandaloo.com/neuf/chery/tiggo-9-phev/,369000.0,369000.0,369000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,306 ch,1,2026-12-08,300–500 k DH
+chery,CHERY Himla,https://www.wandaloo.com/neuf/chery/himla/,249000.0,299000.0,274000.0,Diesel,1,Diesel,Non,9 cv,161 ch,2,2026-12-08,200–300 k DH
+citroen,CITROËN AMI,https://www.wandaloo.com/neuf/citroen/ami/,90700.0,90700.0,90700.0,Électrique,1,Électrique,Oui,5 cv,8 ch,1,2026-12-08,< 200 k DH
+citroen,CITROËN C3,https://www.wandaloo.com/neuf/citroen/c3/,149900.0,205700.0,177800.0,Essence,1,Essence,Non,6 cv,82 à 110 ch,4,2026-12-08,< 200 k DH
+citroen,CITROËN C4,https://www.wandaloo.com/neuf/citroen/c4/,219200.0,263800.0,241500.0,Essence,1,Essence,Non,7 cv,130 à 145 ch,6,2026-12-08,200–300 k DH
+citroen,CITROËN C4 X,https://www.wandaloo.com/neuf/citroen/c4-x/,208800.0,276200.0,242500.0,Essence,1,Essence,Non,7 cv,130 à 145 ch,4,2026-12-08,200–300 k DH
+citroen,CITROËN C3 AirCross,https://www.wandaloo.com/neuf/citroen/c3-aircross/,189100.0,237100.0,213100.0,Essence,1,Essence,Non,7 cv,110 à 145 ch,5,2026-12-08,< 200 k DH
+citroen,CITROËN C5 AirCross,https://www.wandaloo.com/neuf/citroen/c5-aircross/,288000.0,316800.0,302400.0,Essence,1,Essence,Non,7 cv,145 ch,3,2026-12-08,200–300 k DH
+citroen,CITROËN Berlingo,https://www.wandaloo.com/neuf/citroen/berlingo/,196000.0,250800.0,223400.0,Diesel,1,Diesel,Non,6 cv,100 ch,4,2026-12-08,< 200 k DH
+cupra,CUPRA Leon,https://www.wandaloo.com/neuf/cupra/leon/,351900.0,536900.0,444400.0,Diesel | Essence,2,Mixte,Non,8 à 11 cv,150 à 300 ch,4,2026-12-08,300–500 k DH
+cupra,CUPRA Formentor,https://www.wandaloo.com/neuf/cupra/formentor/,378900.0,452900.0,415900.0,Diesel,1,Diesel,Non,8 cv,150 ch,4,2026-12-08,300–500 k DH
+cupra,CUPRA Terramar,https://www.wandaloo.com/neuf/cupra/terramar/,363900.0,426900.0,395400.0,Essence,1,Essence,Non,8 cv,150 ch,2,2026-12-08,300–500 k DH
+cupra,CUPRA Terramar PHEV,https://www.wandaloo.com/neuf/cupra/terramar-phev/,419900.0,503900.0,461900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,204 à 272 ch,2,2026-12-08,300–500 k DH
+dacia,DACIA Spring,https://www.wandaloo.com/neuf/dacia/spring/,215000.0,215000.0,215000.0,Électrique,1,Électrique,Oui,4 cv,65 ch,1,2026-12-08,200–300 k DH
+dacia,DACIA Sandero Streetway,https://www.wandaloo.com/neuf/dacia/sandero-streetway/,132000.0,173000.0,152500.0,Diesel | Essence,2,Mixte,Non,6 cv,95 à 100 ch,5,2026-12-08,< 200 k DH
+dacia,DACIA Sandero Stepway,https://www.wandaloo.com/neuf/dacia/sandero-stepway/,158000.0,187000.0,172500.0,Diesel | Essence,2,Mixte,Non,6 à 7 cv,100 à 102 ch,6,2026-12-08,< 200 k DH
+dacia,DACIA Logan,https://www.wandaloo.com/neuf/dacia/logan/,139000.0,176500.0,157750.0,Diesel | Essence,2,Mixte,Non,6 cv,95 à 100 ch,6,2026-12-08,< 200 k DH
+dacia,DACIA Jogger,https://www.wandaloo.com/neuf/dacia/jogger/,195900.0,227900.0,211900.0,Diesel,1,Diesel,Non,6 cv,102 ch,3,2026-12-08,< 200 k DH
+dacia,DACIA Jogger HEV,https://www.wandaloo.com/neuf/dacia/jogger-hev/,260900.0,260900.0,260900.0,Hybride,1,Hybride,Oui,10 cv,155 ch,1,2026-12-08,200–300 k DH
+dacia,DACIA Duster,https://www.wandaloo.com/neuf/dacia/duster/,226900.0,260500.0,243700.0,Diesel | Essence,2,Mixte,Non,6 à 7 cv,115 à 150 ch,7,2026-12-08,200–300 k DH
+dacia,DACIA Bigster,https://www.wandaloo.com/neuf/dacia/bigster/,245000.0,292500.0,268750.0,Diesel,1,Diesel,Non,6 cv,115 ch,3,2026-12-08,200–300 k DH
+dacia,DACIA Bigster HEV,https://www.wandaloo.com/neuf/dacia/bigster-hev/,283000.0,310000.0,296500.0,Hybride,1,Hybride,Oui,7 cv,155 ch,2,2026-12-08,200–300 k DH
+deepal,DEEPAL S05,https://www.wandaloo.com/neuf/deepal/s05/,334900.0,334900.0,334900.0,Reev,1,REEV (électrique à prolongateur),Oui,8 cv,217 ch,1,2026-12-08,300–500 k DH
+deepal,DEEPAL S07,https://www.wandaloo.com/neuf/deepal/s07/,379900.0,379900.0,379900.0,Reev,1,REEV (électrique à prolongateur),Oui,8 cv,238 ch,1,2026-12-08,300–500 k DH
+deepal,DEEPAL G318,https://www.wandaloo.com/neuf/deepal/g318/,424900.0,454900.0,439900.0,Reev,1,REEV (électrique à prolongateur),Oui,9 cv,430 ch,2,2026-12-08,300–500 k DH
+denza,DENZA B5,https://www.wandaloo.com/neuf/denza/b5/,629900.0,729900.0,679900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,12 cv,578 ch,2,2026-12-08,500 k–1 M DH
+denza,DENZA B8,https://www.wandaloo.com/neuf/denza/b8/,869900.0,869900.0,869900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,12 cv,612 ch,1,2026-12-08,500 k–1 M DH
+denza,DENZA Z9GT,https://www.wandaloo.com/neuf/denza/z9gt/,1075000.0,1075000.0,1075000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,775 ch,1,2026-12-08,> 1 M DH
+denza,DENZA Z9GT EV,https://www.wandaloo.com/neuf/denza/z9gt-ev/,1119000.0,1119000.0,1119000.0,Électrique,1,Électrique,Oui,21 cv,1156 ch,1,2026-12-08,> 1 M DH
+dfsk,DFSK Glory 500,https://www.wandaloo.com/neuf/dfsk/glory-500/,195000.0,205000.0,200000.0,Essence,1,Essence,Non,9 cv,117 ch,2,2026-12-08,< 200 k DH
+dfsk,DFSK E5,https://www.wandaloo.com/neuf/dfsk/e5/,259000.0,309000.0,284000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,277 ch,2,2026-12-08,200–300 k DH
+dongfeng,DONGFENG BOX,https://www.wandaloo.com/neuf/dongfeng/box/,239000.0,239000.0,239000.0,Électrique,1,Électrique,Oui,9 cv,95 ch,1,2026-12-08,200–300 k DH
+dongfeng,DONGFENG SHINE,https://www.wandaloo.com/neuf/dongfeng/shine/,179000.0,199000.0,189000.0,Essence,1,Essence,Non,9 cv,117 ch,2,2026-12-08,< 200 k DH
+dongfeng,DONGFENG SHINE MAX,https://www.wandaloo.com/neuf/dongfeng/shine-max/,269000.0,269000.0,269000.0,Hybride,1,Hybride,Oui,8 cv,205 ch,1,2026-12-08,200–300 k DH
+dongfeng,DONGFENG MAGE,https://www.wandaloo.com/neuf/dongfeng/mage/,269900.0,299900.0,284900.0,Hybride,1,Hybride,Oui,9 cv,197 ch,2,2026-12-08,200–300 k DH
+dongfeng,DONGFENG HUGE,https://www.wandaloo.com/neuf/dongfeng/huge/,319000.0,339000.0,329000.0,Hybride,1,Hybride,Oui,9 cv,197 ch,2,2026-12-08,300–500 k DH
+ds,DS DS 4,https://www.wandaloo.com/neuf/ds/ds-4/,329900.0,379900.0,354900.0,Diesel,1,Diesel,Non,6 cv,130 ch,3,2026-12-08,300–500 k DH
+ds,DS N°4,https://www.wandaloo.com/neuf/ds/n4/,359900.0,479900.0,419900.0,Diesel,1,Diesel,Non,8 cv,130 ch,3,2026-12-08,300–500 k DH
+ds,DS DS 7,https://www.wandaloo.com/neuf/ds/ds-7/,399900.0,449900.0,424900.0,Diesel,1,Diesel,Non,6 cv,130 ch,4,2026-12-08,300–500 k DH
+ds,DS DS 7 E-Tense,https://www.wandaloo.com/neuf/ds/ds-7-e-tense/,519900.0,519900.0,519900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,225 ch,1,2026-12-08,500 k–1 M DH
+exeed,EXEED Exlantix ES,https://www.wandaloo.com/neuf/exeed/exlantix-es/,489900.0,489900.0,489900.0,Reev,1,REEV (électrique à prolongateur),Oui,11 cv,470 ch,1,2026-12-08,300–500 k DH
+exeed,EXEED Exlantix ET,https://www.wandaloo.com/neuf/exeed/exlantix-et/,509900.0,509900.0,509900.0,Reev,1,REEV (électrique à prolongateur),Oui,11 cv,470 ch,1,2026-12-08,500 k–1 M DH
+exeed,EXEED RX,https://www.wandaloo.com/neuf/exeed/rx/,379900.0,443900.0,411900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,367 à 605 ch,2,2026-12-08,300–500 k DH
+exeed,EXEED VX,https://www.wandaloo.com/neuf/exeed/vx/,539900.0,539900.0,539900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,10 cv,503 ch,1,2026-12-08,500 k–1 M DH
+fiat,FIAT 500X,https://www.wandaloo.com/neuf/fiat/500x/,230000.0,250000.0,240000.0,Essence,1,Essence,Non,8 cv,140 ch,2,2026-12-08,200–300 k DH
+fiat,FIAT 600,https://www.wandaloo.com/neuf/fiat/600/,287900.0,295900.0,291900.0,Essence,1,Essence,Non,7 cv,145 ch,3,2026-12-08,200–300 k DH
+fiat,FIAT 600e,https://www.wandaloo.com/neuf/fiat/600e/,482900.0,482900.0,482900.0,Électrique,1,Électrique,Oui,9 cv,156 ch,1,2026-12-08,300–500 k DH
+fiat,FIAT Grizzly,https://www.wandaloo.com/neuf/fiat/grizzly/,190000.0,235000.0,212500.0,Essence,1,Essence,Non,6 cv,100 à 145 ch,8,2026-12-08,< 200 k DH
+fiat,FIAT Grizzly Fastback,https://www.wandaloo.com/neuf/fiat/grizzly-fastback/,180000.0,225000.0,202500.0,Essence,1,Essence,Non,6 cv,100 à 145 ch,8,2026-12-08,< 200 k DH
+fiat,FIAT Doblo,https://www.wandaloo.com/neuf/fiat/doblo/,242150.0,282900.0,262525.0,Diesel,1,Diesel,Non,6 cv,100 ch,3,2026-12-08,200–300 k DH
+ford,FORD Kuga,https://www.wandaloo.com/neuf/ford/kuga/,420000.0,470000.0,445000.0,Hybride,1,Hybride,Oui,14 cv,190 ch,2,2026-12-08,300–500 k DH
+ford,FORD Territory,https://www.wandaloo.com/neuf/ford/territory/,299000.0,359000.0,329000.0,Hybride,1,Hybride,Oui,9 cv,210 ch,2,2026-12-08,200–300 k DH
+ford,FORD Ranger,https://www.wandaloo.com/neuf/ford/ranger/,380000.0,770000.0,575000.0,Diesel,1,Diesel,Non,8 cv,170 ch,4,2026-12-08,300–500 k DH
+gac,GAC Emzoom,https://www.wandaloo.com/neuf/gac/emzoom/,199900.0,219900.0,209900.0,Essence,1,Essence,Non,9 cv,177 ch,2,2026-12-08,< 200 k DH
+gac,GAC Emkoo,https://www.wandaloo.com/neuf/gac/emkoo/,259900.0,289900.0,274900.0,Hybride,1,Hybride,Oui,11 cv,235 ch,2,2026-12-08,200–300 k DH
+gac,GAC S7,https://www.wandaloo.com/neuf/gac/s7/,429900.0,429900.0,429900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,500 ch,1,2026-12-08,300–500 k DH
+gac,GAC GN8 PHEV,https://www.wandaloo.com/neuf/gac/gn8-phev/,549900.0,549900.0,549900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,373 ch,1,2026-12-08,500 k–1 M DH
+geely,GEELY GX3 Pro,https://www.wandaloo.com/neuf/geely/gx3-pro/,149900.0,175896.0,162898.0,Essence,1,Essence,Non,9 cv,103 ch,2,2026-12-08,< 200 k DH
+geely,GEELY EX2,https://www.wandaloo.com/neuf/geely/ex2/,199900.0,199900.0,199900.0,Électrique,1,Électrique,Oui,5 cv,115 ch,1,2026-12-08,< 200 k DH
+geely,GEELY Emgrand,https://www.wandaloo.com/neuf/geely/emgrand/,165000.0,184800.0,174900.0,Essence,1,Essence,Non,9 cv,122 ch,2,2026-12-08,< 200 k DH
+geely,GEELY Coolray,https://www.wandaloo.com/neuf/geely/coolray/,199900.0,244900.0,222400.0,Essence,1,Essence,Non,9 cv,174 ch,2,2026-12-08,< 200 k DH
+geely,GEELY Geometry C,https://www.wandaloo.com/neuf/geely/geometry-c/,299900.0,339900.0,319900.0,Électrique,1,Électrique,Oui,8 cv,204 ch,2,2026-12-08,200–300 k DH
+geely,GEELY CITYRAY,https://www.wandaloo.com/neuf/geely/cityray/,229900.0,274900.0,252400.0,Essence,1,Essence,Non,9 cv,174 ch,3,2026-12-08,200–300 k DH
+geely,GEELY EX5 PHEV,https://www.wandaloo.com/neuf/geely/ex5-phev/,339900.0,339900.0,339900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,260 ch,1,2026-12-08,300–500 k DH
+geely,GEELY Monjaro PHEV,https://www.wandaloo.com/neuf/geely/monjaro-phev/,399900.0,399900.0,399900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,340 ch,1,2026-12-08,300–500 k DH
+geely,GEELY Riddara RD6 PHEV,https://www.wandaloo.com/neuf/geely/riddara-rd6-phev/,379900.0,403655.0,391778.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,354 ch,2,2026-12-08,300–500 k DH
+gwm,GWM HAVAL Jolion Pro,https://www.wandaloo.com/neuf/gwm/haval-jolion-pro/,256000.0,276000.0,266000.0,Hybride,1,Hybride,Oui,9 cv,190 ch,2,2026-12-08,200–300 k DH
+gwm,GWM HAVAL Jolion,https://www.wandaloo.com/neuf/gwm/haval-jolion/,198000.0,234000.0,216000.0,Essence,1,Essence,Non,9 cv,150 ch,3,2026-12-08,< 200 k DH
+gwm,GWM HAVAL H6,https://www.wandaloo.com/neuf/gwm/haval-h6/,286000.0,313900.0,299950.0,Hybride,1,Hybride,Oui,11 cv,243 ch,2,2026-12-08,200–300 k DH
+gwm,GWM HAVAL H6 PHEV,https://www.wandaloo.com/neuf/gwm/haval-h6-phev/,339000.0,368900.0,353950.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,326 à 364 ch,2,2026-12-08,300–500 k DH
+gwm,GWM HAVAL H7 MAX HEV,https://www.wandaloo.com/neuf/gwm/haval-h7-max-hev/,329900.0,329900.0,329900.0,Hybride,1,Hybride,Oui,11 cv,248 ch,2,2026-12-08,300–500 k DH
+gwm,GWM WEY 05,https://www.wandaloo.com/neuf/gwm/wey-05/,569000.0,569000.0,569000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,469 ch,1,2026-12-08,500 k–1 M DH
+gwm,GWM TANK 300,https://www.wandaloo.com/neuf/gwm/tank-300/,423000.0,423000.0,423000.0,Essence,1,Essence,Non,11 cv,217 ch,1,2026-12-08,300–500 k DH
+gwm,GWM POER,https://www.wandaloo.com/neuf/gwm/poer/,229000.0,344000.0,286500.0,,0,Non renseignée,Non,cv,ch,3,2026-12-08,200–300 k DH
+honda,HONDA Jazz,https://www.wandaloo.com/neuf/honda/jazz/,210000.0,210000.0,210000.0,Hybride,1,Hybride,Oui,9 cv,109 ch,1,2026-12-08,200–300 k DH
+honda,HONDA HR-V,https://www.wandaloo.com/neuf/honda/hr-v/,315000.0,315000.0,315000.0,Hybride,1,Hybride,Oui,9 cv,129 ch,1,2026-12-08,300–500 k DH
+honda,HONDA CR-V,https://www.wandaloo.com/neuf/honda/cr-v/,450000.0,450000.0,450000.0,Hybride,1,Hybride,Oui,11 cv,204 ch,2,2026-12-08,300–500 k DH
+honda,HONDA Accord,https://www.wandaloo.com/neuf/honda/accord/,473000.0,473000.0,473000.0,Hybride,1,Hybride,Oui,11 cv,146 ch,1,2026-12-08,300–500 k DH
+hyptec,HYPTEC HT,https://www.wandaloo.com/neuf/hyptec/ht/,439900.0,439900.0,439900.0,Électrique,1,Électrique,Oui,9 cv,340 ch,1,2026-12-08,300–500 k DH
+hyundai,HYUNDAI i10,https://www.wandaloo.com/neuf/hyundai/i10/,156900.0,166900.0,161900.0,Essence,1,Essence,Non,7 cv,83 ch,2,2026-12-08,< 200 k DH
+hyundai,HYUNDAI Grand i10 Sedan,https://www.wandaloo.com/neuf/hyundai/grand-i10-sedan/,154900.0,164900.0,159900.0,Essence,1,Essence,Non,7 cv,83 ch,2,2026-12-08,< 200 k DH
+hyundai,HYUNDAI i20,https://www.wandaloo.com/neuf/hyundai/i20/,184900.0,224900.0,204900.0,Essence,1,Essence,Non,6 à 8 cv,100 ch,6,2026-12-08,< 200 k DH
+hyundai,HYUNDAI Kona,https://www.wandaloo.com/neuf/hyundai/kona/,319900.0,379900.0,349900.0,Hybride,1,Hybride,Oui,9 cv,141 ch,4,2026-12-08,300–500 k DH
+hyundai,HYUNDAI Creta,https://www.wandaloo.com/neuf/hyundai/creta/,229900.0,304900.0,267400.0,Essence,1,Essence,Non,9 cv,115 ch,4,2026-12-08,200–300 k DH
+hyundai,HYUNDAI Accent,https://www.wandaloo.com/neuf/hyundai/accent/,199900.0,249900.0,224900.0,Essence,1,Essence,Non,9 cv,115 ch,3,2026-12-08,< 200 k DH
+hyundai,HYUNDAI Elantra,https://www.wandaloo.com/neuf/hyundai/elantra/,309900.0,339900.0,324900.0,Hybride,1,Hybride,Oui,9 cv,141 ch,3,2026-12-08,300–500 k DH
+hyundai,HYUNDAI Sonata,https://www.wandaloo.com/neuf/hyundai/sonata/,359900.0,429900.0,394900.0,Hybride,1,Hybride,Oui,11 cv,195 ch,3,2026-12-08,300–500 k DH
+hyundai,HYUNDAI Tucson,https://www.wandaloo.com/neuf/hyundai/tucson/,339900.0,439900.0,389900.0,Diesel,1,Diesel,Non,6 cv,134 ch,5,2026-12-08,300–500 k DH
+hyundai,HYUNDAI Tucson HEV,https://www.wandaloo.com/neuf/hyundai/tucson-hev/,349900.0,439900.0,394900.0,Hybride,1,Hybride,Oui,11 cv,230 ch,5,2026-12-08,300–500 k DH
+hyundai,HYUNDAI Tucson PHEV,https://www.wandaloo.com/neuf/hyundai/tucson-phev/,379900.0,449900.0,414900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,253 ch,3,2026-12-08,300–500 k DH
+hyundai,HYUNDAI Santa Fe HEV,https://www.wandaloo.com/neuf/hyundai/santa-fe-hev/,489900.0,579900.0,534900.0,Hybride,1,Hybride,Oui,9 cv,215 ch,3,2026-12-08,300–500 k DH
+hyundai,HYUNDAI IONIQ 5,https://www.wandaloo.com/neuf/hyundai/ioniq-5/,559000.0,599000.0,579000.0,Électrique,1,Électrique,Oui,11 à 15 cv,217 à 306 ch,2,2026-12-08,500 k–1 M DH
+hyundai,HYUNDAI IONIQ 6,https://www.wandaloo.com/neuf/hyundai/ioniq-6/,599000.0,659000.0,629000.0,Électrique,1,Électrique,Oui,11 cv,229 à 325 ch,4,2026-12-08,500 k–1 M DH
+icaur,ICAUR 03T,https://www.wandaloo.com/neuf/icaur/03t/,379000.0,379000.0,379000.0,Reev,1,REEV (électrique à prolongateur),Oui,8 cv,422 ch,1,2026-12-08,300–500 k DH
+icaur,ICAUR V27,https://www.wandaloo.com/neuf/icaur/v27/,419000.0,459000.0,439000.0,Reev,1,REEV (électrique à prolongateur),Oui,8 à 11 cv,252 à 456 ch,2,2026-12-08,300–500 k DH
+jac,JAC E30X,https://www.wandaloo.com/neuf/jac/e30x/,199000.0,219000.0,209000.0,Électrique,1,Électrique,Oui,9 cv,136 ch,2,2026-12-08,< 200 k DH
+jac,JAC T8,https://www.wandaloo.com/neuf/jac/t8/,209000.0,249000.0,229000.0,,0,Non renseignée,Non,cv,ch,2,2026-12-08,200–300 k DH
+jac,JAC T8 PRO,https://www.wandaloo.com/neuf/jac/t8-pro/,219000.0,219000.0,219000.0,Diesel,1,Diesel,Non,8 cv,136 ch,1,2026-12-08,200–300 k DH
+jaecoo,JAECOO J5 HEV,https://www.wandaloo.com/neuf/jaecoo/j5-hev/,269900.0,289900.0,279900.0,Hybride,1,Hybride,Oui,9 cv,224 ch,2,2026-12-08,200–300 k DH
+jaecoo,JAECOO J7,https://www.wandaloo.com/neuf/jaecoo/j7/,240000.0,244000.0,242000.0,Essence,1,Essence,Non,9 cv,194 ch,2,2026-12-08,200–300 k DH
+jaecoo,JAECOO J7 PHEV,https://www.wandaloo.com/neuf/jaecoo/j7-phev/,339000.0,343000.0,341000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,346 ch,2,2026-12-08,300–500 k DH
+jaguar,JAGUAR F-Pace,https://www.wandaloo.com/neuf/jaguar/f-pace/,786360.0,786360.0,786360.0,Diesel,1,Diesel,Non,8 cv,204 ch,1,2026-12-08,500 k–1 M DH
+jeep,JEEP Avenger,https://www.wandaloo.com/neuf/jeep/avenger/,250400.0,289000.0,269700.0,Essence,1,Essence,Non,7 cv,100 à 145 ch,4,2026-12-08,200–300 k DH
+jeep,JEEP Compass,https://www.wandaloo.com/neuf/jeep/compass/,315000.0,388700.0,351850.0,Essence,1,Essence,Non,8 cv,145 ch,3,2026-12-08,300–500 k DH
+jeep,JEEP Wrangler,https://www.wandaloo.com/neuf/jeep/wrangler/,811000.0,811000.0,811000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,380 ch,1,2026-12-08,500 k–1 M DH
+jetour,JETOUR Dashing,https://www.wandaloo.com/neuf/jetour/dashing/,249900.0,279900.0,264900.0,Essence,1,Essence,Non,8 à 9 cv,156 à 197 ch,2,2026-12-08,200–300 k DH
+jetour,JETOUR T1 PHEV,https://www.wandaloo.com/neuf/jetour/t1-phev/,337000.0,337000.0,337000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,8 cv,342 ch,1,2026-12-08,300–500 k DH
+jetour,JETOUR T2,https://www.wandaloo.com/neuf/jetour/t2/,360900.0,399900.0,380400.0,Essence,1,Essence,Non,8 à 9 cv,156 à 254 ch,2,2026-12-08,300–500 k DH
+jetour,JETOUR T2 PHEV,https://www.wandaloo.com/neuf/jetour/t2-phev/,399900.0,429900.0,414900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,9 cv,375 ch,2,2026-12-08,300–500 k DH
+jetour,JETOUR G700 PHEV,https://www.wandaloo.com/neuf/jetour/g700-phev/,599900.0,599900.0,599900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,904 ch,1,2026-12-08,500 k–1 M DH
+kgm,KGM Tivoli,https://www.wandaloo.com/neuf/kgm/tivoli/,162900.0,245900.0,204400.0,Essence,1,Essence,Non,9 cv,163 ch,3,2026-12-08,< 200 k DH
+kgm,KGM Torres,https://www.wandaloo.com/neuf/kgm/torres/,264900.0,324900.0,294900.0,Essence,1,Essence,Non,9 cv,163 ch,3,2026-12-08,200–300 k DH
+kgm,KGM Torres HEV,https://www.wandaloo.com/neuf/kgm/torres-hev/,299900.0,344900.0,322400.0,Hybride,1,Hybride,Oui,9 cv,204 ch,2,2026-12-08,200–300 k DH
+kgm,KGM Torres EVX,https://www.wandaloo.com/neuf/kgm/torres-evx/,429900.0,429900.0,429900.0,Électrique,1,Électrique,Oui,11 cv,207 ch,2,2026-12-08,300–500 k DH
+kgm,KGM Rexton,https://www.wandaloo.com/neuf/kgm/rexton/,289900.0,447900.0,368900.0,Diesel,1,Diesel,Non,9 cv,202 ch,4,2026-12-08,200–300 k DH
+kgm,KGM Musso Grand,https://www.wandaloo.com/neuf/kgm/musso-grand/,232900.0,327900.0,280400.0,Diesel,1,Diesel,Non,9 cv,202 ch,3,2026-12-08,200–300 k DH
+kia,KIA Picanto,https://www.wandaloo.com/neuf/kia/picanto/,134900.0,170900.0,152900.0,Essence,1,Essence,Non,6 cv,67 à 84 ch,5,2026-12-08,< 200 k DH
+kia,KIA Sonet,https://www.wandaloo.com/neuf/kia/sonet/,199900.0,249900.0,224900.0,Essence,1,Essence,Non,9 cv,115 ch,3,2026-12-08,< 200 k DH
+kia,KIA Seltos,https://www.wandaloo.com/neuf/kia/seltos/,279000.0,363000.0,321000.0,Diesel,1,Diesel,Non,6 cv,115 ch,3,2026-12-08,200–300 k DH
+kia,KIA Sportage,https://www.wandaloo.com/neuf/kia/sportage/,329000.0,437500.0,383250.0,Diesel,1,Diesel,Non,6 cv,136 ch,4,2026-12-08,300–500 k DH
+kia,KIA Sportage HEV,https://www.wandaloo.com/neuf/kia/sportage-hev/,369000.0,439000.0,404000.0,Hybride,1,Hybride,Oui,9 cv,215 ch,3,2026-12-08,300–500 k DH
+kia,KIA Sorento,https://www.wandaloo.com/neuf/kia/sorento/,379900.0,545900.0,462900.0,Diesel,1,Diesel,Non,9 cv,202 ch,4,2026-12-08,300–500 k DH
+kia,KIA Sorento HEV,https://www.wandaloo.com/neuf/kia/sorento-hev/,448000.0,545900.0,496950.0,Hybride,1,Hybride,Oui,9 cv,215 ch,2,2026-12-08,300–500 k DH
+kia,KIA Carnival,https://www.wandaloo.com/neuf/kia/carnival/,468900.0,601000.0,534950.0,Diesel,1,Diesel,Non,9 cv,202 ch,2,2026-12-08,300–500 k DH
+kia,KIA EV3,https://www.wandaloo.com/neuf/kia/ev3/,339000.0,448900.0,393950.0,Électrique,1,Électrique,Oui,8 cv,204 ch,3,2026-12-08,300–500 k DH
+kia,KIA EV5,https://www.wandaloo.com/neuf/kia/ev5/,468900.0,572000.0,520450.0,Électrique,1,Électrique,Oui,9 cv,310 ch,3,2026-12-08,300–500 k DH
+kia,KIA EV6,https://www.wandaloo.com/neuf/kia/ev6/,637000.0,718900.0,677950.0,Électrique,1,Électrique,Oui,9 à 13 cv,325 à 585 ch,3,2026-12-08,500 k–1 M DH
+kia,KIA EV9,https://www.wandaloo.com/neuf/kia/ev9/,899000.0,899000.0,899000.0,Électrique,1,Électrique,Oui,9 cv,385 ch,1,2026-12-08,500 k–1 M DH
+kia,KIA Tasman,https://www.wandaloo.com/neuf/kia/tasman/,313900.0,628900.0,471400.0,Diesel,1,Diesel,Non,9 cv,210 ch,5,2026-12-08,300–500 k DH
+land-rover,LAND ROVER Range Rover Evoque,https://www.wandaloo.com/neuf/land-rover/range-rover-evoque/,559000.0,630240.0,594620.0,Diesel,1,Diesel,Non,8 cv,163 ch,2,2026-12-08,500 k–1 M DH
+land-rover,LAND ROVER Range Rover Velar,https://www.wandaloo.com/neuf/land-rover/range-rover-velar/,741360.0,782280.0,761820.0,Diesel,1,Diesel,Non,8 cv,204 ch,2,2026-12-08,500 k–1 M DH
+land-rover,LAND ROVER Defender 110,https://www.wandaloo.com/neuf/land-rover/defender-110/,1090320.0,1244160.0,1167240.0,,0,Non renseignée,Non,0 cv,0 ch,3,2026-12-08,> 1 M DH
+land-rover,LAND ROVER Defender 110 PHEV,https://www.wandaloo.com/neuf/land-rover/defender-110-phev/,1158720.0,1211280.0,1185000.0,,0,Non renseignée,Non,0 cv,0 ch,2,2026-12-08,> 1 M DH
+land-rover,LAND ROVER Range Rover Sport,https://www.wandaloo.com/neuf/land-rover/range-rover-sport/,1190640.0,1456560.0,1323600.0,Diesel,1,Diesel,Non,12 cv,249 à 350 ch,5,2026-12-08,> 1 M DH
+land-rover,LAND ROVER Range Rover Sport PHEV,https://www.wandaloo.com/neuf/land-rover/range-rover-sport-phev/,1335840.0,1505760.0,1420800.0,Hybride rechargeable,1,Hybride rechargeable,Oui,17 cv,440 à 510 ch,3,2026-12-08,> 1 M DH
+land-rover,LAND ROVER Range Rover,https://www.wandaloo.com/neuf/land-rover/range-rover/,1674360.0,2059320.0,1866840.0,Diesel,1,Diesel,Non,12 cv,350 ch,4,2026-12-08,> 1 M DH
+land-rover,LAND ROVER Range Rover PHEV,https://www.wandaloo.com/neuf/land-rover/range-rover-phev/,1652040.0,1893720.0,1772880.0,Hybride rechargeable,1,Hybride rechargeable,Oui,17 cv,460 ch,4,2026-12-08,> 1 M DH
+leapmotor,LEAPMOTOR T03,https://www.wandaloo.com/neuf/leapmotor/t03/,200000.0,200000.0,200000.0,Électrique,1,Électrique,Oui,8 cv,95 ch,1,2026-12-08,< 200 k DH
+leapmotor,LEAPMOTOR B10,https://www.wandaloo.com/neuf/leapmotor/b10/,269000.0,269000.0,269000.0,Reev,1,REEV (électrique à prolongateur),Oui,9 cv,218 ch,1,2026-12-08,200–300 k DH
+leapmotor,LEAPMOTOR C10,https://www.wandaloo.com/neuf/leapmotor/c10/,350000.0,370000.0,360000.0,Reev,1,REEV (électrique à prolongateur),Oui,12 cv,215 ch,2,2026-12-08,300–500 k DH
+lexus,LEXUS ES,https://www.wandaloo.com/neuf/lexus/es/,575000.0,634000.0,604500.0,Hybride,1,Hybride,Oui,14 cv,247 ch,2,2026-12-08,500 k–1 M DH
+lexus,LEXUS ES EV,https://www.wandaloo.com/neuf/lexus/es-ev/,706900.0,706900.0,706900.0,Électrique,1,Électrique,Oui,14 cv,224 ch,1,2026-12-08,500 k–1 M DH
+lexus,LEXUS UX,https://www.wandaloo.com/neuf/lexus/ux/,421900.0,446900.0,434400.0,Hybride,1,Hybride,Oui,11 cv,199 ch,2,2026-12-08,300–500 k DH
+lexus,LEXUS NX,https://www.wandaloo.com/neuf/lexus/nx/,556000.0,656000.0,606000.0,Hybride,1,Hybride,Oui,14 cv,244 ch,3,2026-12-08,500 k–1 M DH
+lexus,LEXUS RX,https://www.wandaloo.com/neuf/lexus/rx/,707000.0,856000.0,781500.0,Hybride,1,Hybride,Oui,14 cv,246 ch,3,2026-12-08,500 k–1 M DH
+lexus,LEXUS RZ,https://www.wandaloo.com/neuf/lexus/rz/,736900.0,736900.0,736900.0,Électrique,1,Électrique,Oui,8 cv,380 ch,1,2026-12-08,500 k–1 M DH
+lynk-et-co,LYNK & CO 06,https://www.wandaloo.com/neuf/lynk-et-co/06/,259000.0,299000.0,279000.0,Essence,1,Essence,Non,9 cv,181 ch,3,2026-12-08,200–300 k DH
+lynk-et-co,LYNK & CO 01,https://www.wandaloo.com/neuf/lynk-et-co/01/,340000.0,340000.0,340000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,280 ch,1,2026-12-08,300–500 k DH
+lynk-et-co,LYNK & CO 02,https://www.wandaloo.com/neuf/lynk-et-co/02/,399000.0,399000.0,399000.0,Électrique,1,Électrique,Oui,11 cv,272 ch,1,2026-12-08,300–500 k DH
+lynk-et-co,LYNK & CO 08,https://www.wandaloo.com/neuf/lynk-et-co/08/,399000.0,399000.0,399000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,345 ch,1,2026-12-08,300–500 k DH
+mahindra,MAHINDRA KUV 100,https://www.wandaloo.com/neuf/mahindra/kuv-100/,116900.0,126900.0,121900.0,Essence,1,Essence,Non,7 cv,82 ch,2,2026-12-08,< 200 k DH
+mahindra,MAHINDRA XUV 3XO,https://www.wandaloo.com/neuf/mahindra/xuv-3xo/,162000.0,216000.0,189000.0,Essence,1,Essence,Non,7 cv,110 ch,4,2026-12-08,< 200 k DH
+mahindra,MAHINDRA Pik-up,https://www.wandaloo.com/neuf/mahindra/pik-up/,185900.0,239000.0,212450.0,Diesel,1,Diesel,Non,9 cv,140 ch,3,2026-12-08,< 200 k DH
+maserati,MASERATI GranTurismo,https://www.wandaloo.com/neuf/maserati/granturismo/,2500000.0,3000000.0,2750000.0,Essence,1,Essence,Non,27 à 29 cv,490 à 550 ch,2,2026-12-08,> 1 M DH
+maserati,MASERATI MC20,https://www.wandaloo.com/neuf/maserati/mc20/,3900000.0,3900000.0,3900000.0,Essence,1,Essence,Non,29 cv,630 ch,1,2026-12-08,> 1 M DH
+maserati,MASERATI Ghibli,https://www.wandaloo.com/neuf/maserati/ghibli/,769000.0,769000.0,769000.0,Essence,1,Essence,Non,11 cv,330 ch,1,2026-12-08,500 k–1 M DH
+maserati,MASERATI Grecale,https://www.wandaloo.com/neuf/maserati/grecale/,850000.0,1250000.0,1050000.0,Essence,1,Essence,Non,11 à 17 cv,300 à 530 ch,3,2026-12-08,500 k–1 M DH
+maserati,MASERATI Levante,https://www.wandaloo.com/neuf/maserati/levante/,959000.0,959000.0,959000.0,Essence,1,Essence,Non,11 cv,330 ch,1,2026-12-08,500 k–1 M DH
+mazda,MAZDA 3,https://www.wandaloo.com/neuf/mazda/3/,305000.0,305000.0,305000.0,Essence,1,Essence,Non,9 cv,120 ch,1,2026-12-08,300–500 k DH
+mazda,MAZDA 3 Berline,https://www.wandaloo.com/neuf/mazda/3-berline/,295000.0,295000.0,295000.0,Essence,1,Essence,Non,9 cv,120 ch,1,2026-12-08,200–300 k DH
+mazda,MAZDA 6,https://www.wandaloo.com/neuf/mazda/6/,422000.0,422000.0,422000.0,Essence,1,Essence,Non,11 cv,145 ch,1,2026-12-08,300–500 k DH
+mazda,MAZDA CX-3,https://www.wandaloo.com/neuf/mazda/cx-3/,330000.0,330000.0,330000.0,Essence,1,Essence,Non,6 cv,105 ch,1,2026-12-08,300–500 k DH
+mazda,MAZDA CX-5,https://www.wandaloo.com/neuf/mazda/cx-5/,453000.0,453000.0,453000.0,Diesel,1,Diesel,Non,9 cv,175 ch,1,2026-12-08,300–500 k DH
+mercedes,MERCEDES Classe A,https://www.wandaloo.com/neuf/mercedes/classe-a/,399000.0,514000.0,456500.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,300–500 k DH
+mercedes,MERCEDES Classe A Berline,https://www.wandaloo.com/neuf/mercedes/classe-a-berline/,454000.0,524000.0,489000.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,300–500 k DH
+mercedes,MERCEDES Classe C,https://www.wandaloo.com/neuf/mercedes/classe-c/,529000.0,824000.0,676500.0,Diesel,1,Diesel,Non,8 cv,197 ch,4,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES CLA,https://www.wandaloo.com/neuf/mercedes/cla/,519000.0,719000.0,619000.0,Essence,1,Essence,Non,8 à 9 cv,156 à 211 ch,9,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES CLA EV,https://www.wandaloo.com/neuf/mercedes/cla-ev/,649000.0,819000.0,734000.0,Électrique,1,Électrique,Oui,9 à 11 cv,272 à 354 ch,6,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES CLA Coupé,https://www.wandaloo.com/neuf/mercedes/cla-coupe/,529000.0,669000.0,599000.0,Diesel,1,Diesel,Non,8 cv,190 ch,4,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES Classe E,https://www.wandaloo.com/neuf/mercedes/classe-e/,639000.0,979000.0,809000.0,Diesel,1,Diesel,Non,8 cv,197 ch,3,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES Classe E PHEV,https://www.wandaloo.com/neuf/mercedes/classe-e-phev/,789000.0,1069000.0,929000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,313 ch,3,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES CLE Coupé,https://www.wandaloo.com/neuf/mercedes/cle-coupe/,815000.0,965000.0,890000.0,Essence,1,Essence,Non,11 cv,204 à 258 ch,4,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES CLE Cabriolet,https://www.wandaloo.com/neuf/mercedes/cle-cabriolet/,895000.0,1045000.0,970000.0,Essence,1,Essence,Non,11 cv,204 à 258 ch,4,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES Classe S,https://www.wandaloo.com/neuf/mercedes/classe-s/,1630000.0,1995000.0,1812500.0,Diesel,1,Diesel,Non,12 cv,286 ch,4,2026-12-08,> 1 M DH
+mercedes,MERCEDES Classe S PHEV,https://www.wandaloo.com/neuf/mercedes/classe-s-phev/,1970000.0,2280000.0,2125000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,17 cv,367 ch,3,2026-12-08,> 1 M DH
+mercedes,MERCEDES GLA,https://www.wandaloo.com/neuf/mercedes/gla/,449000.0,579000.0,514000.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,300–500 k DH
+mercedes,MERCEDES GLB,https://www.wandaloo.com/neuf/mercedes/glb/,549000.0,599000.0,574000.0,Essence,1,Essence,Non,8 cv,163 ch,2,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES GLC,https://www.wandaloo.com/neuf/mercedes/glc/,639000.0,914000.0,776500.0,Diesel,1,Diesel,Non,8 cv,197 ch,4,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES GLC PHEV,https://www.wandaloo.com/neuf/mercedes/glc-phev/,819000.0,1064000.0,941500.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,320 ch,4,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES GLC Coupé,https://www.wandaloo.com/neuf/mercedes/glc-coupe/,765000.0,1110000.0,937500.0,Diesel,1,Diesel,Non,8 cv,197 à 269 ch,6,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES GLE,https://www.wandaloo.com/neuf/mercedes/gle/,949000.0,1160000.0,1054500.0,Diesel,1,Diesel,Non,8 à 12 cv,269 à 367 ch,4,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES GLE Coupé,https://www.wandaloo.com/neuf/mercedes/gle-coupe/,1199000.0,1429000.0,1314000.0,Diesel,1,Diesel,Non,8 à 12 cv,269 à 367 ch,4,2026-12-08,> 1 M DH
+mercedes,MERCEDES GLS,https://www.wandaloo.com/neuf/mercedes/gls/,1450000.0,1550000.0,1500000.0,Diesel,1,Diesel,Non,12 cv,367 ch,2,2026-12-08,> 1 M DH
+mercedes,MERCEDES Classe G,https://www.wandaloo.com/neuf/mercedes/classe-g/,1740000.0,2299000.0,2019500.0,Diesel | Essence,2,Mixte,Non,12 à 23 cv,330 à 585 ch,3,2026-12-08,> 1 M DH
+mercedes,MERCEDES EQA,https://www.wandaloo.com/neuf/mercedes/eqa/,649000.0,729000.0,689000.0,Électrique,1,Électrique,Oui,9 cv,190 ch,2,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES EQB,https://www.wandaloo.com/neuf/mercedes/eqb/,679000.0,759000.0,719000.0,Électrique,1,Électrique,Oui,9 cv,190 ch,2,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES EQE,https://www.wandaloo.com/neuf/mercedes/eqe/,916000.0,1136000.0,1026000.0,Électrique,1,Électrique,Oui,17 cv,292 ch,2,2026-12-08,500 k–1 M DH
+mercedes,MERCEDES EQS,https://www.wandaloo.com/neuf/mercedes/eqs/,1690000.0,2185000.0,1937500.0,Électrique,1,Électrique,Oui,17 à 21 cv,360 à 544 ch,2,2026-12-08,> 1 M DH
+mercedes,MERCEDES EQE SUV,https://www.wandaloo.com/neuf/mercedes/eqe-suv/,1016000.0,1310000.0,1163000.0,Électrique,1,Électrique,Oui,17 à 21 cv,292 à 408 ch,4,2026-12-08,> 1 M DH
+mercedes,MERCEDES EQS SUV,https://www.wandaloo.com/neuf/mercedes/eqs-suv/,1880000.0,2260000.0,2070000.0,Électrique,1,Électrique,Oui,17 à 21 cv,360 à 544 ch,2,2026-12-08,> 1 M DH
+mg,MG MG3,https://www.wandaloo.com/neuf/mg/mg3/,159000.0,159000.0,159000.0,Essence,1,Essence,Non,9 cv,115 ch,1,2026-12-08,< 200 k DH
+mg,MG MG3 HEV,https://www.wandaloo.com/neuf/mg/mg3-hev/,189000.0,219000.0,204000.0,Hybride,1,Hybride,Oui,9 cv,195 ch,3,2026-12-08,< 200 k DH
+mg,MG MG 5,https://www.wandaloo.com/neuf/mg/mg-5/,175000.0,175000.0,175000.0,Essence,1,Essence,Non,9 cv,110 ch,1,2026-12-08,< 200 k DH
+mg,MG ZS HEV,https://www.wandaloo.com/neuf/mg/zs-hev/,249000.0,269000.0,259000.0,Hybride,1,Hybride,Oui,9 cv,197 ch,2,2026-12-08,200–300 k DH
+mg,MG HS,https://www.wandaloo.com/neuf/mg/hs/,239000.0,239000.0,239000.0,Essence,1,Essence,Non,9 cv,170 ch,1,2026-12-08,200–300 k DH
+mg,MG HS HEV,https://www.wandaloo.com/neuf/mg/hs-hev/,278000.0,312000.0,295000.0,Hybride,1,Hybride,Oui,9 cv,224 ch,2,2026-12-08,200–300 k DH
+mg,MG Cyberster,https://www.wandaloo.com/neuf/mg/cyberster/,680000.0,680000.0,680000.0,Électrique,1,Électrique,Oui,11 cv,510 ch,1,2026-12-08,500 k–1 M DH
+mini,MINI Cooper 3 portes,https://www.wandaloo.com/neuf/mini/cooper-3-portes/,325000.0,440500.0,382750.0,Essence,1,Essence,Non,9 à 11 cv,156 à 204 ch,6,2026-12-08,300–500 k DH
+mini,MINI Cooper 3 portes Electric,https://www.wandaloo.com/neuf/mini/cooper-3-portes-electric/,399500.0,399500.0,399500.0,Électrique,1,Électrique,Oui,9 cv,184 ch,1,2026-12-08,300–500 k DH
+mini,MINI Cooper 5 portes,https://www.wandaloo.com/neuf/mini/cooper-5-portes/,338500.0,454000.0,396250.0,Essence,1,Essence,Non,9 à 11 cv,156 à 204 ch,6,2026-12-08,300–500 k DH
+mini,MINI Aceman,https://www.wandaloo.com/neuf/mini/aceman/,429500.0,429500.0,429500.0,Électrique,1,Électrique,Oui,9 cv,184 ch,1,2026-12-08,300–500 k DH
+mini,MINI Countryman,https://www.wandaloo.com/neuf/mini/countryman/,367000.0,528000.0,447500.0,Diesel | Essence,2,Mixte,Non,8 à 12 cv,156 à 218 ch,9,2026-12-08,300–500 k DH
+mini,MINI Countryman Electric,https://www.wandaloo.com/neuf/mini/countryman-electric/,542000.0,628000.0,585000.0,Électrique,1,Électrique,Oui,11 cv,204 ch,2,2026-12-08,500 k–1 M DH
+mitsubishi,MITSUBISHI Outlander Sport,https://www.wandaloo.com/neuf/mitsubishi/outlander-sport/,219000.0,269000.0,244000.0,Essence,1,Essence,Non,8 cv,105 ch,3,2026-12-08,200–300 k DH
+nissan,NISSAN Magnite,https://www.wandaloo.com/neuf/nissan/magnite/,156900.0,204900.0,180900.0,Essence,1,Essence,Non,6 cv,100 ch,4,2026-12-08,< 200 k DH
+nissan,NISSAN Juke,https://www.wandaloo.com/neuf/nissan/juke/,234900.0,284900.0,259900.0,Essence,1,Essence,Non,6 cv,114 ch,4,2026-12-08,200–300 k DH
+nissan,NISSAN Qashqai HEV,https://www.wandaloo.com/neuf/nissan/qashqai-hev/,319900.0,379900.0,349900.0,Hybride,1,Hybride,Oui,10 cv,190 ch,3,2026-12-08,300–500 k DH
+nissan,NISSAN X-Trail,https://www.wandaloo.com/neuf/nissan/x-trail/,409900.0,449900.0,429900.0,Hybride,1,Hybride,Oui,10 cv,213 ch,2,2026-12-08,300–500 k DH
+omoda,OMODA 3,https://www.wandaloo.com/neuf/omoda/3/,140000.0,140000.0,140000.0,Essence,1,Essence,Non,9 cv,113 ch,1,2026-12-08,< 200 k DH
+omoda,OMODA C5,https://www.wandaloo.com/neuf/omoda/c5/,220000.0,224000.0,222000.0,Essence,1,Essence,Non,9 cv,154 ch,2,2026-12-08,200–300 k DH
+omoda,OMODA E5,https://www.wandaloo.com/neuf/omoda/e5/,280000.0,284000.0,282000.0,Électrique,1,Électrique,Oui,8 cv,85 ch,2,2026-12-08,200–300 k DH
+omoda,OMODA 5 SHS-H,https://www.wandaloo.com/neuf/omoda/5-shs-h/,265000.0,269000.0,267000.0,Hybride,1,Hybride,Oui,11 cv,224 ch,2,2026-12-08,200–300 k DH
+opel,OPEL Rocks-e,https://www.wandaloo.com/neuf/opel/rocks-e/,90000.0,90000.0,90000.0,Électrique,1,Électrique,Oui,5 cv,8 ch,1,2026-12-08,< 200 k DH
+opel,OPEL Corsa,https://www.wandaloo.com/neuf/opel/corsa/,190000.0,206000.0,198000.0,Diesel | Essence,2,Mixte,Non,6 à 7 cv,100 à 102 ch,3,2026-12-08,< 200 k DH
+opel,OPEL Astra,https://www.wandaloo.com/neuf/opel/astra/,285000.0,315000.0,300000.0,Diesel,1,Diesel,Non,6 cv,130 ch,2,2026-12-08,200–300 k DH
+opel,OPEL Mokka,https://www.wandaloo.com/neuf/opel/mokka/,235000.0,266000.0,250500.0,Essence,1,Essence,Non,7 cv,130 ch,3,2026-12-08,200–300 k DH
+opel,OPEL Frontera,https://www.wandaloo.com/neuf/opel/frontera/,219000.0,252000.0,235500.0,Essence,1,Essence,Non,7 cv,130 à 145 ch,4,2026-12-08,200–300 k DH
+opel,OPEL Frontera EV,https://www.wandaloo.com/neuf/opel/frontera-ev/,279000.0,279000.0,279000.0,Électrique,1,Électrique,Oui,9 cv,113 ch,1,2026-12-08,200–300 k DH
+opel,OPEL Grandland,https://www.wandaloo.com/neuf/opel/grandland/,293000.0,359000.0,326000.0,Essence,1,Essence,Non,7 cv,145 ch,3,2026-12-08,200–300 k DH
+peugeot,PEUGEOT 208,https://www.wandaloo.com/neuf/peugeot/208/,190500.0,240700.0,215600.0,Diesel | Essence,2,Mixte,Non,6 à 7 cv,75 à 110 ch,6,2026-12-08,< 200 k DH
+peugeot,PEUGEOT e-208,https://www.wandaloo.com/neuf/peugeot/e-208/,343500.0,343500.0,343500.0,Électrique,1,Électrique,Oui,9 cv,156 ch,1,2026-12-08,300–500 k DH
+peugeot,PEUGEOT 308,https://www.wandaloo.com/neuf/peugeot/308/,281700.0,335600.0,308650.0,Diesel,1,Diesel,Non,6 cv,130 ch,5,2026-12-08,200–300 k DH
+peugeot,PEUGEOT 408,https://www.wandaloo.com/neuf/peugeot/408/,275600.0,419900.0,347750.0,,0,Non renseignée,Non,cv,ch,4,2026-12-08,200–300 k DH
+peugeot,PEUGEOT 2008,https://www.wandaloo.com/neuf/peugeot/2008/,245300.0,293400.0,269350.0,Essence,1,Essence,Non,7 cv,145 ch,4,2026-12-08,200–300 k DH
+peugeot,PEUGEOT 3008,https://www.wandaloo.com/neuf/peugeot/3008/,295500.0,364000.0,329750.0,Essence,1,Essence,Non,7 cv,145 ch,4,2026-12-08,200–300 k DH
+peugeot,PEUGEOT 5008,https://www.wandaloo.com/neuf/peugeot/5008/,315900.0,408100.0,362000.0,Essence,1,Essence,Non,7 cv,145 ch,4,2026-12-08,300–500 k DH
+peugeot,PEUGEOT Rifter,https://www.wandaloo.com/neuf/peugeot/rifter/,222700.0,301300.0,262000.0,Diesel,1,Diesel,Non,6 cv,100 ch,4,2026-12-08,200–300 k DH
+peugeot,PEUGEOT Partner,https://www.wandaloo.com/neuf/peugeot/partner/,212500.0,212500.0,212500.0,Diesel,1,Diesel,Non,6 cv,92 ch,1,2026-12-08,200–300 k DH
+renault,RENAULT Kardian,https://www.wandaloo.com/neuf/renault/kardian/,177000.0,208000.0,192500.0,Diesel | Essence,2,Mixte,Non,6 cv,100 à 102 ch,6,2026-12-08,< 200 k DH
+renault,RENAULT Clio,https://www.wandaloo.com/neuf/renault/clio/,207500.0,270000.0,238750.0,Essence,1,Essence,Non,7 cv,115 ch,8,2026-12-08,200–300 k DH
+renault,RENAULT Clio E-Tech,https://www.wandaloo.com/neuf/renault/clio-e-tech/,250000.0,300000.0,275000.0,Hybride,1,Hybride,Oui,8 cv,160 ch,5,2026-12-08,200–300 k DH
+renault,RENAULT 5 E-Tech,https://www.wandaloo.com/neuf/renault/5-e-tech/,290000.0,290000.0,290000.0,Électrique,1,Électrique,Oui,8 cv,122 ch,1,2026-12-08,200–300 k DH
+renault,RENAULT Captur,https://www.wandaloo.com/neuf/renault/captur/,255000.0,255000.0,255000.0,Essence,1,Essence,Non,7 cv,155 ch,1,2026-12-08,200–300 k DH
+renault,RENAULT Captur E-Tech,https://www.wandaloo.com/neuf/renault/captur-e-tech/,290000.0,310000.0,300000.0,Hybride,1,Hybride,Oui,8 cv,160 ch,2,2026-12-08,200–300 k DH
+renault,RENAULT Mégane Sedan,https://www.wandaloo.com/neuf/renault/megane-sedan/,309500.0,329500.0,319500.0,Diesel,1,Diesel,Non,6 cv,115 ch,2,2026-12-08,300–500 k DH
+renault,RENAULT Mégane E-Tech,https://www.wandaloo.com/neuf/renault/megane-e-tech/,422000.0,422000.0,422000.0,Électrique,1,Électrique,Oui,9 cv,220 ch,1,2026-12-08,300–500 k DH
+renault,RENAULT Arkana,https://www.wandaloo.com/neuf/renault/arkana/,300000.0,330000.0,315000.0,Hybride,1,Hybride,Oui,9 cv,145 ch,2,2026-12-08,200–300 k DH
+renault,RENAULT Austral,https://www.wandaloo.com/neuf/renault/austral/,360000.0,395000.0,377500.0,Hybride,1,Hybride,Oui,7 cv,200 ch,2,2026-12-08,300–500 k DH
+renault,RENAULT Boreal,https://www.wandaloo.com/neuf/renault/boreal/,279000.0,279000.0,279000.0,Essence,1,Essence,Non,7 cv,145 ch,1,2026-12-08,200–300 k DH
+renault,RENAULT Boreal E-Tech,https://www.wandaloo.com/neuf/renault/boreal-e-tech/,319000.0,349000.0,334000.0,Hybride,1,Hybride,Oui,8 cv,160 ch,2,2026-12-08,300–500 k DH
+renault,RENAULT Rafale,https://www.wandaloo.com/neuf/renault/rafale/,415000.0,440000.0,427500.0,Hybride,1,Hybride,Oui,7 cv,200 ch,2,2026-12-08,300–500 k DH
+renault,RENAULT Express VAN,https://www.wandaloo.com/neuf/renault/express-van/,155000.0,162000.0,158500.0,Diesel,1,Diesel,Non,6 cv,95 ch,2,2026-12-08,< 200 k DH
+renault,RENAULT Express,https://www.wandaloo.com/neuf/renault/express/,178000.0,199000.0,188500.0,Diesel,1,Diesel,Non,6 cv,95 ch,3,2026-12-08,< 200 k DH
+renault,RENAULT Kangoo,https://www.wandaloo.com/neuf/renault/kangoo/,250500.0,305500.0,278000.0,Diesel,1,Diesel,Non,6 cv,115 ch,3,2026-12-08,200–300 k DH
+rox,ROX 01,https://www.wandaloo.com/neuf/rox/01/,700000.0,720000.0,710000.0,Reev,1,REEV (électrique à prolongateur),Oui,12 cv,476 ch,2,2026-12-08,500 k–1 M DH
+rox,ROX Adamas,https://www.wandaloo.com/neuf/rox/adamas/,800000.0,835000.0,817500.0,Reev,1,REEV (électrique à prolongateur),Oui,12 cv,476 ch,2,2026-12-08,500 k–1 M DH
+seat,SEAT Ibiza,https://www.wandaloo.com/neuf/seat/ibiza/,170900.0,235900.0,203400.0,Essence,1,Essence,Non,6 à 7 cv,80 à 115 ch,4,2026-12-08,< 200 k DH
+seat,SEAT Arona,https://www.wandaloo.com/neuf/seat/arona/,215900.0,255900.0,235900.0,Essence,1,Essence,Non,7 cv,115 ch,3,2026-12-08,200–300 k DH
+seat,SEAT Leon,https://www.wandaloo.com/neuf/seat/leon/,286900.0,320900.0,303900.0,Diesel | Essence,2,Mixte,Non,8 cv,116 à 150 ch,3,2026-12-08,200–300 k DH
+seat,SEAT Ateca,https://www.wandaloo.com/neuf/seat/ateca/,310900.0,392900.0,351900.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,300–500 k DH
+seres,SERES Seres 3,https://www.wandaloo.com/neuf/seres/seres-3/,390000.0,390000.0,390000.0,Électrique,1,Électrique,Oui,9 cv,163 ch,1,2026-12-08,300–500 k DH
+seres,SERES Seres 5,https://www.wandaloo.com/neuf/seres/seres-5/,700000.0,750000.0,725000.0,Électrique,1,Électrique,Oui,11 à 17 cv,300 à 585 ch,2,2026-12-08,500 k–1 M DH
+skoda,ŠKODA Fabia,https://www.wandaloo.com/neuf/skoda/fabia/,171900.0,241000.0,206450.0,Essence,1,Essence,Non,6 cv,80 à 115 ch,4,2026-12-08,< 200 k DH
+skoda,ŠKODA Scala,https://www.wandaloo.com/neuf/skoda/scala/,199900.0,273000.0,236450.0,Essence,1,Essence,Non,6 cv,115 ch,4,2026-12-08,< 200 k DH
+skoda,ŠKODA Octavia,https://www.wandaloo.com/neuf/skoda/octavia/,297900.0,357000.0,327450.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,200–300 k DH
+skoda,ŠKODA Superb,https://www.wandaloo.com/neuf/skoda/superb/,379900.0,493000.0,436450.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,300–500 k DH
+skoda,ŠKODA Kamiq,https://www.wandaloo.com/neuf/skoda/kamiq/,228900.0,280000.0,254450.0,Essence,1,Essence,Non,6 cv,115 ch,4,2026-12-08,200–300 k DH
+skoda,ŠKODA Karoq,https://www.wandaloo.com/neuf/skoda/karoq/,322900.0,398000.0,360450.0,Diesel,1,Diesel,Non,8 cv,150 ch,3,2026-12-08,300–500 k DH
+skoda,ŠKODA Kodiaq,https://www.wandaloo.com/neuf/skoda/kodiaq/,346900.0,491000.0,418950.0,Diesel,1,Diesel,Non,8 cv,150 ch,9,2026-12-08,300–500 k DH
+smart,SMART #1,https://www.wandaloo.com/neuf/smart/1/,424000.0,539000.0,481500.0,Électrique,1,Électrique,Oui,11 cv,272 ch,4,2026-12-08,300–500 k DH
+smart,SMART #3,https://www.wandaloo.com/neuf/smart/3/,439000.0,554000.0,496500.0,Électrique,1,Électrique,Oui,11 cv,272 ch,4,2026-12-08,300–500 k DH
+smart,SMART #5,https://www.wandaloo.com/neuf/smart/5/,519000.0,689000.0,604000.0,Électrique,1,Électrique,Oui,11 cv,340 ch,4,2026-12-08,500 k–1 M DH
+soueast,SOUEAST S05 ICE,https://www.wandaloo.com/neuf/soueast/s05-ice/,189900.0,189900.0,189900.0,Essence,1,Essence,Non,9 cv,156 ch,1,2026-12-08,< 200 k DH
+soueast,SOUEAST S06 ICE,https://www.wandaloo.com/neuf/soueast/s06-ice/,219900.0,269900.0,244900.0,Essence,1,Essence,Non,9 cv,156 à 197 ch,2,2026-12-08,200–300 k DH
+soueast,SOUEAST S06 DM,https://www.wandaloo.com/neuf/soueast/s06-dm/,269900.0,321900.0,295900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,360 ch,2,2026-12-08,200–300 k DH
+soueast,SOUEAST S07,https://www.wandaloo.com/neuf/soueast/s07/,249900.0,269900.0,259900.0,Essence,1,Essence,Non,9 cv,156 à 197 ch,2,2026-12-08,200–300 k DH
+soueast,SOUEAST S08 DM,https://www.wandaloo.com/neuf/soueast/s08-dm/,349900.0,349900.0,349900.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,347 ch,1,2026-12-08,300–500 k DH
+soueast,SOUEAST S09,https://www.wandaloo.com/neuf/soueast/s09/,289900.0,289900.0,289900.0,Essence,1,Essence,Non,11 cv,254 ch,1,2026-12-08,200–300 k DH
+suzuki,SUZUKI Swift,https://www.wandaloo.com/neuf/suzuki/swift/,185000.0,185000.0,185000.0,Essence,1,Essence,Non,7 cv,82 ch,1,2026-12-08,< 200 k DH
+suzuki,SUZUKI Jimny,https://www.wandaloo.com/neuf/suzuki/jimny/,225000.0,240000.0,232500.0,Essence,1,Essence,Non,8 cv,102 ch,2,2026-12-08,200–300 k DH
+toyota,TOYOTA Yaris HEV,https://www.wandaloo.com/neuf/toyota/yaris-hev/,220200.0,247000.0,233600.0,Hybride,1,Hybride,Oui,9 cv,116 ch,2,2026-12-08,200–300 k DH
+toyota,TOYOTA Corolla Prestige,https://www.wandaloo.com/neuf/toyota/corolla-prestige/,270900.0,318000.0,294450.0,Hybride,1,Hybride,Oui,8 cv,140 ch,2,2026-12-08,200–300 k DH
+toyota,TOYOTA Corolla Sport,https://www.wandaloo.com/neuf/toyota/corolla-sport/,293900.0,328900.0,311400.0,Hybride,1,Hybride,Oui,8 cv,140 ch,2,2026-12-08,200–300 k DH
+toyota,TOYOTA Yaris Cross,https://www.wandaloo.com/neuf/toyota/yaris-cross/,259900.0,319500.0,289700.0,Hybride,1,Hybride,Oui,9 cv,116 ch,7,2026-12-08,200–300 k DH
+toyota,TOYOTA C-HR,https://www.wandaloo.com/neuf/toyota/c-hr/,319900.0,343900.0,331900.0,Hybride,1,Hybride,Oui,10 cv,140 ch,2,2026-12-08,300–500 k DH
+toyota,TOYOTA Corolla X SUV,https://www.wandaloo.com/neuf/toyota/corolla-x-suv/,303900.0,353900.0,328900.0,Hybride,1,Hybride,Oui,10 cv,122 ch,3,2026-12-08,300–500 k DH
+toyota,TOYOTA bZ4X,https://www.wandaloo.com/neuf/toyota/bz4x/,533900.0,533900.0,533900.0,Électrique,1,Électrique,Oui,9 cv,224 ch,1,2026-12-08,500 k–1 M DH
+toyota,TOYOTA RAV 4,https://www.wandaloo.com/neuf/toyota/rav-4/,388900.0,503900.0,446400.0,Hybride,1,Hybride,Oui,11 cv,183 à 191 ch,5,2026-12-08,300–500 k DH
+toyota,TOYOTA Land Cruiser Prado,https://www.wandaloo.com/neuf/toyota/land-cruiser-prado/,667000.0,813900.0,740450.0,Diesel,1,Diesel,Non,11 cv,204 ch,3,2026-12-08,500 k–1 M DH
+toyota,TOYOTA Fortuner,https://www.wandaloo.com/neuf/toyota/fortuner/,463900.0,574000.0,518950.0,Diesel,1,Diesel,Non,9 cv,150 ch,2,2026-12-08,300–500 k DH
+volkswagen,VOLKSWAGEN Golf,https://www.wandaloo.com/neuf/volkswagen/golf/,291000.0,489000.0,390000.0,Diesel,1,Diesel,Non,8 cv,150 ch,4,2026-12-08,200–300 k DH
+volkswagen,VOLKSWAGEN T-Cross,https://www.wandaloo.com/neuf/volkswagen/t-cross/,319000.0,339000.0,329000.0,Essence,1,Essence,Non,6 cv,116 ch,2,2026-12-08,300–500 k DH
+volkswagen,VOLKSWAGEN T-ROC,https://www.wandaloo.com/neuf/volkswagen/t-roc/,319000.0,475000.0,397000.0,Essence,1,Essence,Non,8 cv,150 ch,7,2026-12-08,300–500 k DH
+volkswagen,VOLKSWAGEN Taigo,https://www.wandaloo.com/neuf/volkswagen/taigo/,237000.0,369000.0,303000.0,Essence,1,Essence,Non,6 cv,116 ch,3,2026-12-08,200–300 k DH
+volkswagen,VOLKSWAGEN Tiguan,https://www.wandaloo.com/neuf/volkswagen/tiguan/,368000.0,620000.0,494000.0,Diesel,1,Diesel,Non,8 cv,150 ch,4,2026-12-08,300–500 k DH
+volkswagen,VOLKSWAGEN Tayron,https://www.wandaloo.com/neuf/volkswagen/tayron/,449000.0,659000.0,554000.0,Diesel,1,Diesel,Non,8 cv,150 ch,4,2026-12-08,300–500 k DH
+volkswagen,VOLKSWAGEN Touareg,https://www.wandaloo.com/neuf/volkswagen/touareg/,575000.0,879000.0,727000.0,Diesel,1,Diesel,Non,12 cv,286 ch,3,2026-12-08,500 k–1 M DH
+volkswagen,VOLKSWAGEN Caddy,https://www.wandaloo.com/neuf/volkswagen/caddy/,291000.0,385000.0,338000.0,Diesel,1,Diesel,Non,8 cv,122 ch,2,2026-12-08,200–300 k DH
+volvo,VOLVO EX30,https://www.wandaloo.com/neuf/volvo/ex30/,399000.0,549000.0,474000.0,Électrique,1,Électrique,Oui,18 cv,272 à 428 ch,5,2026-12-08,300–500 k DH
+volvo,VOLVO XC40,https://www.wandaloo.com/neuf/volvo/xc40/,380000.0,420000.0,400000.0,Essence,1,Essence,Non,11 cv,163 ch,2,2026-12-08,300–500 k DH
+volvo,VOLVO XC60,https://www.wandaloo.com/neuf/volvo/xc60/,480000.0,480000.0,480000.0,Essence,1,Essence,Non,11 cv,250 ch,1,2026-12-08,300–500 k DH
+volvo,VOLVO XC60 PHEV,https://www.wandaloo.com/neuf/volvo/xc60-phev/,630000.0,695000.0,662500.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,462 ch,2,2026-12-08,500 k–1 M DH
+volvo,VOLVO XC90 PHEV,https://www.wandaloo.com/neuf/volvo/xc90-phev/,750000.0,900000.0,825000.0,Hybride rechargeable,1,Hybride rechargeable,Oui,11 cv,462 ch,3,2026-12-08,500 k–1 M DH
+xpeng,XPENG P7+,https://www.wandaloo.com/neuf/xpeng/p7/,495000.0,495000.0,495000.0,Électrique,1,Électrique,Oui,17 cv,313 ch,1,2026-12-08,300–500 k DH
+xpeng,XPENG G6,https://www.wandaloo.com/neuf/xpeng/g6/,395000.0,583000.0,489000.0,Électrique,1,Électrique,Oui,16 cv,251 à 486 ch,3,2026-12-08,300–500 k DH
+xpeng,XPENG G9,https://www.wandaloo.com/neuf/xpeng/g9/,595000.0,770000.0,682500.0,Électrique,1,Électrique,Oui,16 cv,350 à 575 ch,3,2026-12-08,500 k–1 M DH
+zeekr,ZEEKR X,https://www.wandaloo.com/neuf/zeekr/x/,359000.0,489000.0,424000.0,Électrique,1,Électrique,Oui,à 11 cv,à 272 ch,3,2026-12-08,300–500 k DH
+zeekr,ZEEKR 001,https://www.wandaloo.com/neuf/zeekr/001/,625000.0,755000.0,690000.0,Électrique,1,Électrique,Oui,11 cv,272 à 544 ch,3,2026-12-08,500 k–1 M DH
+zeekr,ZEEKR 7X,https://www.wandaloo.com/neuf/zeekr/7x/,535000.0,655000.0,595000.0,Électrique,1,Électrique,Oui,11 à 17 cv,416 à 646 ch,3,2026-12-08,500 k–1 M DH
