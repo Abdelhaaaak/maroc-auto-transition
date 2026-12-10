@@ -1,0 +1,5 @@
+paire,vehicule,motorisation,prix_dh,conso,unite_conso,puissance_cv,vignette_dh_an,entretien_dh_km,assurance_pct,valeur_residuelle_pct,source_prix,source_conso
+Même marque : Kia Seltos vs Kia EV3,Kia Seltos 1.5 CRDi (diesel),Diesel,279000,5.8,L/100 km,6,700,0.25,0.03,0.45,Le Matin (prix de lancement 2026),Kia Maroc via Le Matin (WLTP mixte)
+Même marque : Kia Seltos vs Kia EV3,Kia EV3 150 kW (électrique),Électrique,339000,14.9,kWh/100 km,8,0,0.15,0.03,0.35,wandaloo.com (catalogue déc. 2026),wandaloo.com fiche technique (mixte)
+Même prix : Kia Sportage vs BYD Atto 3,Kia Sportage 1.6 CRDi (diesel),Diesel,329000,5.9,L/100 km,6,700,0.25,0.03,0.45,wandaloo.com (catalogue déc. 2026),wandaloo.com fiche technique (mixte)
+Même prix : Kia Sportage vs BYD Atto 3,BYD Atto 3 150 kW (électrique),Électrique,339900,15.6,kWh/100 km,10,0,0.15,0.03,0.35,wandaloo.com (catalogue déc. 2026),wandaloo.com fiche technique (mixte)
